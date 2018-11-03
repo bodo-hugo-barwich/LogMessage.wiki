@@ -1,4 +1,4 @@
-# API Documentation </title>
+# API Documentation
 <frameset cols="20%,80%">
   <frameset rows="30%,70%">
     <frame src="toc.html" name="moduleListFrame"
