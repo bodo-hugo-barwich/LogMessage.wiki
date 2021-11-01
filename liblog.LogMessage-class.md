@@ -65,7 +65,7 @@ See Also:
 
 ## Methhod Details
 
-### '__init__(self, logmessage='', errormessage='', errorcode=0)`
+### `__init__(self, logmessage='', errormessage='', errorcode=0)`
 _(Constructor)_
 
 A LogMessage Object can be instanciated providing initial Report Message,
