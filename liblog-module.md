@@ -1,5 +1,6 @@
 | [Home](liblog-module) | [Trees](module-tree.html) | Indices | Help | LogMessage |
-| :-: | :-: | :-: | :-: | :-: |
+| :-: | :-: | :-: | :-: | :-: | \
+
 Module liblog
 
 # Module liblog
