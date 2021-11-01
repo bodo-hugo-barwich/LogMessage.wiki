@@ -1,4 +1,4 @@
-|   Home   | 	   Trees  |  	   Indices   | 	   Help  |  LogMessage | \
+| [Home](liblog-module) | [Trees](module-tree.html) | Indices | Help | LogMessage | \
 Module liblog
 
 # Module liblog
@@ -16,4 +16,4 @@ This is a Class to manage accumulative Log and Error strings and the numeric Err
 ## Variables
 \_\_package__ = None
 
-|   Home    |	   Trees    |	   Indices    |	   Help  |   LogMessage |\
+| [Home](liblog-module) | [Trees](module-tree.html) | Indices | Help | LogMessage |
