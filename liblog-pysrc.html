@@ -30,7 +30,12 @@
       <th>&nbsp;&nbsp;&nbsp;<a
         href="help.html">Help</a>&nbsp;&nbsp;&nbsp;</th>
 
-      <th class="navbar" width="100%"></th>
+  <!-- Project homepage -->
+      <th class="navbar" align="right" width="100%">
+        <table border="0" cellpadding="0" cellspacing="0">
+          <tr><th class="navbar" align="center"
+            >LogMessage</th>
+          </tr></table></th>
   </tr>
 </table>
 <table width="100%" cellpadding="0" cellspacing="0">
@@ -137,7 +142,7 @@
 <a name="L80"></a><tt class="py-lineno"> 80</tt>  <tt class="py-line">   </tt>
 <a name="L81"></a><tt class="py-lineno"> 81</tt>  <tt class="py-line">    </tt>
 <a name="L82"></a><tt class="py-lineno"> 82</tt>  <tt class="py-line">  <tt class="py-comment">#-----------------------------------------------------------------------------------------</tt> </tt>
-<a name="L83"></a><tt class="py-lineno"> 83</tt>  <tt class="py-line">  <tt class="py-comment">#Administration Methods</tt> </tt>
+<a name="L83"></a><tt class="py-lineno"> 83</tt>  <tt class="py-line">  <tt class="py-comment">#  Administration Methods</tt> </tt>
 <a name="L84"></a><tt class="py-lineno"> 84</tt>  <tt class="py-line"> </tt>
 <a name="L85"></a><tt class="py-lineno"> 85</tt>  <tt class="py-line"> </tt>
 <a name="LogMessage.addReport"></a><div id="LogMessage.addReport-def"><a name="L86"></a><tt class="py-lineno"> 86</tt> <a class="py-toggle" href="#" id="LogMessage.addReport-toggle" onclick="return toggle('LogMessage.addReport');">-</a><tt class="py-line">  <tt class="py-keyword">def</tt> <a class="py-def-name" href="liblog.LogMessage-class.html#addReport">addReport</a><tt class="py-op">(</tt><tt class="py-param">self</tt><tt class="py-op">,</tt> <tt class="py-param">message</tt><tt class="py-op">)</tt><tt class="py-op">:</tt> </tt>
@@ -250,8 +255,8 @@
 <a name="L193"></a><tt class="py-lineno">193</tt>  <tt class="py-line">   </tt>
 <a name="L194"></a><tt class="py-lineno">194</tt>  <tt class="py-line">   </tt>
 <a name="L195"></a><tt class="py-lineno">195</tt>  <tt class="py-line">   </tt>
-<a name="L196"></a><tt class="py-lineno">196</tt>  <tt class="py-line">  <tt class="py-comment">#-----------------------------------------------------------------------------------------</tt> </tt>
-<a name="L197"></a><tt class="py-lineno">197</tt>  <tt class="py-line">  <tt class="py-comment">#Consultation Methods</tt> </tt>
+<a name="L196"></a><tt class="py-lineno">196</tt>  <tt class="py-line">  <tt class="py-comment"># -----------------------------------------------------------------------------------------</tt> </tt>
+<a name="L197"></a><tt class="py-lineno">197</tt>  <tt class="py-line">  <tt class="py-comment">#  Consultation Methods</tt> </tt>
 <a name="L198"></a><tt class="py-lineno">198</tt>  <tt class="py-line"> </tt>
 <a name="L199"></a><tt class="py-lineno">199</tt>  <tt class="py-line">   </tt>
 <a name="LogMessage.getReportArray"></a><div id="LogMessage.getReportArray-def"><a name="L200"></a><tt class="py-lineno">200</tt> <a class="py-toggle" href="#" id="LogMessage.getReportArray-toggle" onclick="return toggle('LogMessage.getReportArray');">-</a><tt class="py-line">  <tt class="py-keyword">def</tt> <a class="py-def-name" href="liblog.LogMessage-class.html#getReportArray">getReportArray</a><tt class="py-op">(</tt><tt class="py-param">self</tt><tt class="py-op">)</tt><tt class="py-op">:</tt> </tt>
@@ -272,7 +277,7 @@
 <a name="L215"></a><tt class="py-lineno">215</tt>  <tt class="py-line">       </tt>
 <a name="LogMessage.getReportString"></a><div id="LogMessage.getReportString-def"><a name="L216"></a><tt class="py-lineno">216</tt> <a class="py-toggle" href="#" id="LogMessage.getReportString-toggle" onclick="return toggle('LogMessage.getReportString');">-</a><tt class="py-line">  <tt class="py-keyword">def</tt> <a class="py-def-name" href="liblog.LogMessage-class.html#getReportString">getReportString</a><tt class="py-op">(</tt><tt class="py-param">self</tt><tt class="py-op">)</tt><tt class="py-op">:</tt> </tt>
 </div><div id="LogMessage.getReportString-collapsed" style="display:none;" pad="+++" indent="++++++"></div><div id="LogMessage.getReportString-expanded"><a name="L217"></a><tt class="py-lineno">217</tt>  <tt class="py-line">    <tt class="py-docstring">'''</tt> </tt>
-<a name="L218"></a><tt class="py-lineno">218</tt>  <tt class="py-line"><tt class="py-docstring">    LogMessage.report Property which represents All Report Messages </tt> </tt>
+<a name="L218"></a><tt class="py-lineno">218</tt>  <tt class="py-line"><tt class="py-docstring">    LogMessage.report Attribute which represents All Report Messages </tt> </tt>
 <a name="L219"></a><tt class="py-lineno">219</tt>  <tt class="py-line"><tt class="py-docstring">     </tt> </tt>
 <a name="L220"></a><tt class="py-lineno">220</tt>  <tt class="py-line"><tt class="py-docstring">    :returns: All Report Messages as single String joined each Message in a new Line</tt> </tt>
 <a name="L221"></a><tt class="py-lineno">221</tt>  <tt class="py-line"><tt class="py-docstring">    :rtype: string</tt> </tt>
@@ -285,7 +290,7 @@
 <a name="L228"></a><tt class="py-lineno">228</tt>  <tt class="py-line">   </tt>
 <a name="LogMessage.getErrorString"></a><div id="LogMessage.getErrorString-def"><a name="L229"></a><tt class="py-lineno">229</tt> <a class="py-toggle" href="#" id="LogMessage.getErrorString-toggle" onclick="return toggle('LogMessage.getErrorString');">-</a><tt class="py-line">  <tt class="py-keyword">def</tt> <a class="py-def-name" href="liblog.LogMessage-class.html#getErrorString">getErrorString</a><tt class="py-op">(</tt><tt class="py-param">self</tt><tt class="py-op">)</tt><tt class="py-op">:</tt> </tt>
 </div><div id="LogMessage.getErrorString-collapsed" style="display:none;" pad="+++" indent="++++++"></div><div id="LogMessage.getErrorString-expanded"><a name="L230"></a><tt class="py-lineno">230</tt>  <tt class="py-line">    <tt class="py-docstring">'''</tt> </tt>
-<a name="L231"></a><tt class="py-lineno">231</tt>  <tt class="py-line"><tt class="py-docstring">    LogMessage.error Property which represents All Error Messages</tt> </tt>
+<a name="L231"></a><tt class="py-lineno">231</tt>  <tt class="py-line"><tt class="py-docstring">    LogMessage.error Attribute which represents All Error Messages</tt> </tt>
 <a name="L232"></a><tt class="py-lineno">232</tt>  <tt class="py-line"><tt class="py-docstring">    </tt> </tt>
 <a name="L233"></a><tt class="py-lineno">233</tt>  <tt class="py-line"><tt class="py-docstring">    :returns: All Error Messages as single String joined each Massage in a new Line</tt> </tt>
 <a name="L234"></a><tt class="py-lineno">234</tt>  <tt class="py-line"><tt class="py-docstring">    :rtype: string</tt> </tt>
@@ -336,14 +341,19 @@ expandto(location.href);
       <th>&nbsp;&nbsp;&nbsp;<a
         href="help.html">Help</a>&nbsp;&nbsp;&nbsp;</th>
 
-      <th class="navbar" width="100%"></th>
+  <!-- Project homepage -->
+      <th class="navbar" align="right" width="100%">
+        <table border="0" cellpadding="0" cellspacing="0">
+          <tr><th class="navbar" align="center"
+            >LogMessage</th>
+          </tr></table></th>
   </tr>
 </table>
 <table border="0" cellpadding="0" cellspacing="0" width="100%%">
   <tr>
     <td align="left" class="footer">
     Generated by Epydoc 3.0.1
-    on Sat Nov  3 16:40:49 2018
+    on Thu Nov  1 22:12:58 2018
     </td>
     <td align="right" class="footer">
       <a target="mainFrame" href="http://epydoc.sourceforge.net"
