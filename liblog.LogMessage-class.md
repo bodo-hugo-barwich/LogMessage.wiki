@@ -95,13 +95,14 @@ code](liblog-pysrc#LogMessage.getErrorCode) |
 
 ## Properties
 
-string |  [report](liblog.LogMessage-class#report)
-LogMessage.report Attribute which represents All Report Messages
---- | ---
-string |  [error](liblog.LogMessage-class#error)
-LogMessage.error Attribute which represents All Error Messages
-integer |  [code](liblog.LogMessage-class#code)
-LogMessage.code Attribute which represents the Highest Error Code
+| Data Type | Property Name |
+| --- | --- |
+| string | `[report](liblog.LogMessage-class#report)` \
+LogMessage.report Attribute which represents All Report Messages |
+| string |  `[error](liblog.LogMessage-class#error)` \
+LogMessage.error Attribute which represents All Error Messages |
+| integer | `[code](liblog.LogMessage-class#code)` \
+LogMessage.code Attribute which represents the Highest Error Code |
 
 **Inherited from`object`**: `__class__`
 
