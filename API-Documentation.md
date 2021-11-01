@@ -1,7 +1,3 @@
 # API Documentation
-  <!-- Home link -->
-**Home**
-  <!-- Tree link -->
-**[Trees](module-tree.html)**
-  <!-- Project homepage -->
-**LogMessage**
+  <!-- Home link --> <!-- Tree link --><!-- Project homepage -->
+|**Home**|**[Trees](module-tree.html)**|**LogMessage**|

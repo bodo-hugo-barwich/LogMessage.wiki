@@ -1,4 +1,4 @@
-   Home    	   Trees    	   Indices    	   Help    LogMessage
+|   Home   | 	   Trees  |  	   Indices   | 	   Help  |  LogMessage | \
 Module liblog
 # Module liblog
 
@@ -9,7 +9,7 @@ This Module provides the LogMessage Class which implements an accumulative Log a
 **Author**: Bodo Hugo Barwich
 
 ## Classes
-* LogMessage
+* **LogMessage** \
 This is a Class to manage accumulative Log and Error strings and the numeric Error Code and return them as single String
 
 ## Variables
