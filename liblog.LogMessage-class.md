@@ -45,10 +45,8 @@ See Also:
 | | `[addErrorCode](liblog.LogMessage-class#addErrorCode)(self, code)` <br />  This will keep the Highest added Error Code in the Attribute LogMessage.code | |
 | | `[setErrorCode](liblog.LogMessage-class#setErrorCode)(self, code=0)` <br /> This will overwrite the existing Error Code with the new Error Code | [source code](liblog-pysrc#LogMessage.setErrorCode) |
 | | `clear(self)` <br /> Resets the [LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error) and [LogMessage.code](liblog.LogMessage-class#code) Property It empties the Lists and resets the Output Buffer. | [source code](liblog-pysrc#LogMessage.clear) |
-| list[string] | `[getReportArray](liblog.LogMessage-class#getReportArray)(self)` <br />
-Returns: The Report Messages as List of Strings |  [source code](liblog-pysrc#LogMessage.getReportArray) |
-| list[string] | `[getErrorArray](liblog.LogMessage-class#getErrorArray)` <br />
-Returns: The Error Messages as List of Strings | [source code](liblog-pysrc#LogMessage.getErrorArray) |
+| list[string] | `[getReportArray](liblog.LogMessage-class#getReportArray)(self)` <br /> Returns: The Report Messages as List of Strings |  [source code](liblog-pysrc#LogMessage.getReportArray) |
+| list[string] | `[getErrorArray](liblog.LogMessage-class#getErrorArray)` <br /> Returns: The Error Messages as List of Strings | [source code](liblog-pysrc#LogMessage.getErrorArray) |
 | string | `[getReportString](liblog.LogMessage-class#getReportString)(self)` <br /> LogMessage.report Attribute which represents All Report Messages | [source code](liblog-pysrc#LogMessage.getReportString) |
 | string | `[getErrorString](liblog.LogMessage-class#getErrorString)(self)` <br /> LogMessage.error Attribute which represents All Error Messages | [source code](liblog-pysrc#LogMessage.getErrorString) |
 | integer | `[getErrorCode](liblog.LogMessage-class#getErrorCode)(self)` <br /> LogMessage.code Attribute which represents the Highest Error Code | [source code](liblog-pysrc#LogMessage.getErrorCode) |
