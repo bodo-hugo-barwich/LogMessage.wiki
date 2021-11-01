@@ -33,6 +33,8 @@ See Also:
 
 ## Instance Methods
 
+| | |
+| --- | --- | --- |
 | | `[__init__](liblog.LogMessage-class#__init__)(self, logmessage='', errormessage='', errorcode=0)`\
 A LogMessage Object can be instanciated providing initial Report Message,
 Error Message and Error Code | [source code](liblog-
