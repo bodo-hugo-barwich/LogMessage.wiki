@@ -14,6 +14,6 @@ This Module provides the LogMessage Class which implements an accumulative Log a
 This is a Class to manage accumulative Log and Error strings and the numeric Error Code and return them as single String
 
 ## Variables
-\__package__ = None
+\_\_package__ = None
 
-|   Home    |	   Trees    |	   Indices    |	   Help  |   LogMessage \
+|   Home    |	   Trees    |	   Indices    |	   Help  |   LogMessage |\
