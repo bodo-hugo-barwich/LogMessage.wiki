@@ -33,78 +33,70 @@ See Also:
 
 ## Instance Methods
 
-| | `[__init__](liblog.LogMessage-class#__init__)(self, logmessage='', errormessage='', errorcode=0)`
+| | `[__init__](liblog.LogMessage-class#__init__)(self, logmessage='', errormessage='', errorcode=0)`\
 A LogMessage Object can be instanciated providing initial Report Message,
-Error Message and Error Code |  [source code](liblog-
-pysrc#LogMessage.__init__)
----|---|---
-  |  | `__del__(self)`
+Error Message and Error Code | [source code](liblog-
+pysrc#LogMessage.__init__) |
+--- | --- | ---
+| | `__del__(self)`
 On Destruction the Lists of strings will be freed |  [source code](liblog-
-pysrc#LogMessage.__del__)
----|---|---
-  |  | '[addReport](liblog.LogMessage-class#addReport)(self, message)`
+pysrc#LogMessage.__del__) |
+--- | --- | ---
+| | `[addReport](liblog.LogMessage-class#addReport)(self, message)`
 Adds a Message to the Report String |  [source code](liblog-
-pysrc#LogMessage.addReport)
----|---|---
-  |  | [addError](liblog.LogMessage-class#addError)(self, message,
-code=0)
+pysrc#LogMessage.addReport) |
+--- | --- | ---
+| | `[addError](liblog.LogMessage-class#addError)(self, message, code=0)` \
 Adds an Error Message and an Error Code. Errors are treated in an accumulative
 way that means that the Error Code is only overwritten by an higher Error Code
 as described in [LogMessage.addErrorCode](liblog.LogMessage-
 class#addErrorCode) |  [source code](liblog-
-pysrc#LogMessage.addError)
+pysrc#LogMessage.addError) |
 ---|---|---
-  |  | [setReport](liblog.LogMessage-class#setReport)(self,
-message=`'````'`)
-This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-
+| | `[setReport](liblog.LogMessage-class#setReport)(self, message='')` \
+  This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-
 class#report) string |  [source code](liblog-
-pysrc#LogMessage.setReport)
+pysrc#LogMessage.setReport) |
 ---|---|---
-  |  | [setError](liblog.LogMessage-class#setError)(self,
-message=`'````'`, code=None)
-This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-
+| | `[setError](liblog.LogMessage-class#setError)(self, message='', code=None)` \
+  This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-
 class#error) string and sets and replaces the
 [LogMessage.code](liblog.LogMessage-class#code) Error Code |  [source
 code](liblog-pysrc#LogMessage.setError)
 ---|---|---
-  |  | [addErrorCode](liblog.LogMessage-class#addErrorCode)(self, code)
-This will keep the Highest added Error Code in the Attribute LogMessage.code |
-
+| | `[addErrorCode](liblog.LogMessage-class#addErrorCode)(self, code)` \
+  This will keep the Highest added Error Code in the Attribute LogMessage.code |
 ---|---|---
-  |  | [setErrorCode](liblog.LogMessage-class#setErrorCode)(self, code=0)
-This will overwrite the existing Error Code with the new Error Code |  [source
-code](liblog-pysrc#LogMessage.setErrorCode)
+| | `[setErrorCode](liblog.LogMessage-class#setErrorCode)(self, code=0)` \
+  This will overwrite the existing Error Code with the new Error Code |  [source
+code](liblog-pysrc#LogMessage.setErrorCode) |
 ---|---|---
-  |  | clear(self)
-Resets the [LogMessage.report](liblog.LogMessage-class#report),
+| | `clear(self)` \
+  Resets the [LogMessage.report](liblog.LogMessage-class#report),
 [LogMessage.error](liblog.LogMessage-class#error) and
 [LogMessage.code](liblog.LogMessage-class#code) Property It empties the
 Lists and resets the Output Buffer. |  [source code](liblog-
-pysrc#LogMessage.clear)
----|---|---
-list[string] |  | [getReportArray](liblog.LogMessage-
-class#getReportArray)(self)
+pysrc#LogMessage.clear) |
+--- | --- | ---
+| list[string] | `[getReportArray](liblog.LogMessage-class#getReportArray)(self)` \
 Returns: The Report Messages as List of Strings |  [source code](liblog-
-pysrc#LogMessage.getReportArray)
----|---
-list[string] |  | [getErrorArray](liblog.LogMessage-
-class#getErrorArray)(self)
+pysrc#LogMessage.getReportArray) |
+--- | --- | ---
+| list[string] | `[getErrorArray](liblog.LogMessage-class#getErrorArray)(self)`
 Returns: The Error Messages as List of Strings |  [source code](liblog-
-pysrc#LogMessage.getErrorArray)
+pysrc#LogMessage.getErrorArray) |
 ---|---|---
-string |  | [getReportString](liblog.LogMessage-
-class#getReportString)(self)
-LogMessage.report Attribute which represents All Report Messages |  [source
-code](liblog-pysrc#LogMessage.getReportString)
+| string | `[getReportString](liblog.LogMessage-class#getReportString)(self)` \
+LogMessage.report Attribute which represents All Report Messages | [source
+code](liblog-pysrc#LogMessage.getReportString) |
 ---|---|---
-string |  | [getErrorString](liblog.LogMessage-
-class#getErrorString)(self)
-LogMessage.error Attribute which represents All Error Messages |  [source
-code](liblog-pysrc#LogMessage.getErrorString)
+| string | `[getErrorString](liblog.LogMessage-class#getErrorString)(self)` \
+LogMessage.error Attribute which represents All Error Messages | [source
+code](liblog-pysrc#LogMessage.getErrorString) |
 ---|---|---
-integer |  | [getErrorCode](liblog.LogMessage-class#getErrorCode)(self)
-LogMessage.code Attribute which represents the Highest Error Code |  [source
-code](liblog-pysrc#LogMessage.getErrorCode)
+| integer | `[getErrorCode](liblog.LogMessage-class#getErrorCode)(self)` \
+ LogMessage.code Attribute which represents the Highest Error Code |  [source
+code](liblog-pysrc#LogMessage.getErrorCode) |
 ---|---|---
 
 **Inherited from`object`**: `__delattr__`, `__format__`, `__getattribute__`,
@@ -115,6 +107,7 @@ code](liblog-pysrc#LogMessage.getErrorCode)
 
 string |  [report](liblog.LogMessage-class#report)
 LogMessage.report Attribute which represents All Report Messages
+--- | ---
 string |  [error](liblog.LogMessage-class#error)
 LogMessage.error Attribute which represents All Error Messages
 integer |  [code](liblog.LogMessage-class#code)
