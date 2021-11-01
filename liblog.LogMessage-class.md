@@ -1,10 +1,7 @@
-[Home](liblog-module)    |    [Trees](module-tree)    |
-[Indices](identifier-index)    |    [Help](help)    |  | LogMessage
----
-[Module liblog](liblog-module) :: Class LogMessage  |  | [[hide
-private](javascript:void\(0\);)]
----
-[[frames](frames)] | [no frames](liblog.LogMessage-class)]
+| [Home](liblog-module) | [Trees](module-tree) |[Indices](identifier-index) | [Help](help) | | LogMessage |
+| :-: | :-: | :-: | :-: | --- | :-: |
+
+[Module liblog](liblog-module) :: Class LogMessage
 
 # Class LogMessage
 
