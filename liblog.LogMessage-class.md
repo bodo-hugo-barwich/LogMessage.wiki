@@ -43,10 +43,8 @@ See Also:
 | | `[setReport](liblog.LogMessage-class#setReport)(self, message='')`<br /> This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-class#report) string | [source code](liblog-pysrc#LogMessage.setReport) |
 | | `[setError](liblog.LogMessage-class#setError)(self, message='', code=None)` <br /> This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-class#error) string and sets and replaces the[LogMessage.code](liblog.LogMessage-class#code) Error Code | [source code](liblog-pysrc#LogMessage.setError) |
 | | `[addErrorCode](liblog.LogMessage-class#addErrorCode)(self, code)` <br />  This will keep the Highest added Error Code in the Attribute LogMessage.code | |
-| | `[setErrorCode](liblog.LogMessage-class#setErrorCode)(self, code=0)` \
-  This will overwrite the existing Error Code with the new Error Code | [source code](liblog-pysrc#LogMessage.setErrorCode) |
-| | `clear(self)` \
-Resets the [LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error) and [LogMessage.code](liblog.LogMessage-class#code) Property It empties the
+| | `[setErrorCode](liblog.LogMessage-class#setErrorCode)(self, code=0)` <br /> This will overwrite the existing Error Code with the new Error Code | [source code](liblog-pysrc#LogMessage.setErrorCode) |
+| | `clear(self)` <br /> Resets the [LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error) and [LogMessage.code](liblog.LogMessage-class#code) Property It empties the
 Lists and resets the Output Buffer. | [source code](liblog-pysrc#LogMessage.clear) |
 | list[string] | `[getReportArray](liblog.LogMessage-class#getReportArray)(self)` <br />
 Returns: The Report Messages as List of Strings |  [source code](liblog-pysrc#LogMessage.getReportArray) |
