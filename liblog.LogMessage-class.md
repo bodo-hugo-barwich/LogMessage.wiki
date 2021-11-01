@@ -31,19 +31,18 @@ See Also:
 
 [LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error), [LogMessage.code](liblog.LogMessage-class#code)
 
-| Instance Methods | | [hide private]
----|---|---
-| | `[__init__](liblog.LogMessage-class#__init__)(self,
-logmessage='', errormessage='', errorcode=0)`
+## Instance Methods
+
+| | `[__init__](liblog.LogMessage-class#__init__)(self, logmessage='', errormessage='', errorcode=0)`
 A LogMessage Object can be instanciated providing initial Report Message,
 Error Message and Error Code |  [source code](liblog-
 pysrc#LogMessage.__init__)
 ---|---|---
-  |  | __del__(self)
+  |  | `__del__(self)`
 On Destruction the Lists of strings will be freed |  [source code](liblog-
 pysrc#LogMessage.__del__)
 ---|---|---
-  |  | [addReport](liblog.LogMessage-class#addReport)(self, message)
+  |  | '[addReport](liblog.LogMessage-class#addReport)(self, message)`
 Adds a Message to the Report String |  [source code](liblog-
 pysrc#LogMessage.addReport)
 ---|---|---
@@ -112,8 +111,8 @@ code](liblog-pysrc#LogMessage.getErrorCode)
 `__hash__`, `__new__`, `__reduce__`, `__reduce_ex__`, `__repr__`,
 `__setattr__`, `__sizeof__`, `__str__`, `__subclasshook__`
 
-| Properties | [hide private]
----|---
+## Properties
+
 string |  [report](liblog.LogMessage-class#report)
 LogMessage.report Attribute which represents All Report Messages
 string |  [error](liblog.LogMessage-class#error)
@@ -123,45 +122,28 @@ LogMessage.code Attribute which represents the Highest Error Code
 
 **Inherited from`object`**: `__class__`
 
-| Method Details | [hide private]
----|---
-
-|
+## Methhod Details
 
 ### '__init__(self, logmessage='', errormessage='', errorcode=0)`
 _(Constructor)_
 
-|
----|---
 A LogMessage Object can be instanciated providing initial Report Message,
 Error Message and Error Code
 
-Parameters:
-
-
-
+**Parameters**:
   * **`logmessage`** (string) - A string Message that will be stored as [LogMessage.report](liblog.LogMessage-class#report) string Property
   * **`errormessage`** (string) - A string Message that will be stored as [LogMessage.error](liblog.LogMessage-class#error) string Property
   * **`errorcode`** (integer) - A whole Number that will be stored single [LogMessage.code](liblog.LogMessage-class#code) numeric Property
 
-Overrides: object.__init__
+**Overrides**: object.__init__
 
-See Also:
+**See Also**:\
+[LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error), [LogMessage.code](liblog.LogMessage-class#code)
 
-     [LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error), [LogMessage.code](liblog.LogMessage-class#code)
-
-|
-
-### addReport(self, message)
-
-|
----|---
+### `addReport(self, message)`
 Adds a Message to the Report String
 
-Parameters:
-
-
-
+**Parameters**:
   * **`message`** (string) - A String that will be added to the LogMessage.report string Property
 
 **See Also:** [LogMessage.report](liblog.LogMessage-class#report)
