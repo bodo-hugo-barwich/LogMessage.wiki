@@ -32,7 +32,7 @@ See Also:
 ## Instance Methods
 
 | Return Value | Method Name | Source |
-| --- | --- | --- |
+| --- | :-- | :-: |
 | | `[__init__](liblog.LogMessage-class#__init__)(self, logmessage='', errormessage='', errorcode=0)` <br /> A LogMessage Object can be instanciated providing initial Report Message, Error Message and Error Code | [source code](liblog-pysrc#LogMessage.__init__) |
 | | `__del__(self)` <br /> On Destruction the Lists of strings will be freed |  [source code](liblog-pysrc#LogMessage.__del__) |
 | | `[addReport](liblog.LogMessage-class#addReport)(self, message)` <br /> Adds a Message to the Report String | [source code](liblog-pysrc#LogMessage.addReport) |
@@ -46,9 +46,9 @@ See Also:
 | list[string] | `[getErrorArray](liblog.LogMessage-class#getErrorArray)` <br /> Returns: The Error Messages as List of Strings | [source code](liblog-pysrc#LogMessage.getErrorArray) |
 | string | `[getReportString](liblog.LogMessage-class#getReportString)(self)` <br /> LogMessage.report Attribute which represents All Report Messages | [source code](liblog-pysrc#LogMessage.getReportString) |
 | string | `[getErrorString](liblog.LogMessage-class#getErrorString)(self)` <br /> LogMessage.error Attribute which represents All Error Messages | [source code](liblog-pysrc#LogMessage.getErrorString) |
-| integer | `[getErrorCode](liblog.LogMessage-class#getErrorCode)(self)` <br /> LogMessage.code Attribute which represents the Highest Error Code | [source code](liblog-pysrc#LogMessage.getErrorCode) |
+| integer | [`getErrorCode`](liblog.LogMessage-class#getErrorCode)`(self)` <br /> LogMessage.code Attribute which represents the Highest Error Code | [source code](liblog-pysrc#LogMessage.getErrorCode) |
 
-**Inherited from`object`**: `__delattr__`, `__format__`, `__getattribute__`,
+**Inherited from** `object`: `__delattr__`, `__format__`, `__getattribute__`,
 `__hash__`, `__new__`, `__reduce__`, `__reduce_ex__`, `__repr__`,
 `__setattr__`, `__sizeof__`, `__str__`, `__subclasshook__`
 
@@ -56,16 +56,17 @@ See Also:
 ## Properties
 
 | Data Type | Property Name |
-| --- | --- |
-| string | `[report](liblog.LogMessage-class#report)` <br /> LogMessage.report Attribute which represents All Report Messages |
-| string |  `[error](liblog.LogMessage-class#error)` <br /> LogMessage.error Attribute which represents All Error Messages |
-| integer | `[code](liblog.LogMessage-class#code)` <br /> LogMessage.code Attribute which represents the Highest Error Code |
+| --: | :-- |
+| string | [`report`](liblog.LogMessage-class#report) <br /> LogMessage.report Attribute which represents All Report Messages |
+| string |  [`error`](liblog.LogMessage-class#error) <br /> LogMessage.error Attribute which represents All Error Messages |
+| integer | [`code`](liblog.LogMessage-class#code) <br /> LogMessage.code Attribute which represents the Highest Error Code |
 
 **Inherited from`object`**: `__class__`
 
+
 ## Methhod Details
 
-### `__init__(self, logmessage='', errormessage='', errorcode=0)`
+### ___init__(self, logmessage='', errormessage='', errorcode=0)_
 _(Constructor)_
 
 A LogMessage Object can be instanciated providing initial Report Message,
@@ -81,7 +82,7 @@ Error Message and Error Code
 **See Also**:\
 [LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error), [LogMessage.code](liblog.LogMessage-class#code)
 
-### `addReport(self, message)`
+### _addReport(self, message)_
 Adds a Message to the Report String
 
 **Parameters**:
@@ -89,207 +90,135 @@ Adds a Message to the Report String
 
 **See Also:** [LogMessage.report](liblog.LogMessage-class#report)
 
-|
 
-### addError(self, message, code=0)
+### _addError(self, message, code=0)_
 
-|
----|---
 Adds an Error Message and an Error Code. Errors are treated in an accumulative
 way that means that the Error Code is only overwritten by an higher Error Code
 as described in [LogMessage.addErrorCode](liblog.LogMessage-
 class#addErrorCode)
 
-Parameters:
-
-
-
+**Parameters**:
   * **`message`** (string) - The Message to be added to the [LogMessage.error](liblog.LogMessage-class#error) Property
   * **`code`** (integer) - The Error Code to be added
 
 **See Also:** [LogMessage.addErrorCode](liblog.LogMessage-
 class#addErrorCode)
 
-|
 
-### setReport(self, message=`'````'`)
+### _setReport(self, message='')_
 
-|
----|---
 This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-
 class#report) string
 
-Parameters:
-
-
-
+**Parameters**:
   * **`message`** (string) - The Message string thet replaces the former Report Message string
 
 
+### _setError(self, message='', code=None)_
 
-|
-
-### setError(self, message=`'````'`, code=None)
-
-|
----|---
 This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-
 class#error) string and sets and replaces the
 [LogMessage.code](liblog.LogMessage-class#code) Error Code
 
-Parameters:
-
-
-
+**Parameters**:
   * **`message`** (string) - The Message string that replaces former the former Error Message String
   * **`code`** (integer) - The Error Code that replaces the former Error Code
 
 
+### _addErrorCode(self, code)_
 
-|
-
-### addErrorCode(self, code)
-
-|
----|---
 This will keep the Highest added Error Code in the Attribute LogMessage.code
 
-Parameters:
-
-
-
+**Parameters**:
   * **`code`** (integer) - The Error Code to be added
 
 
+### _setErrorCode(self, code=0)_
 
-|
-
-### setErrorCode(self, code=0)
-
-|
----|---
 This will overwrite the existing Error Code with the new Error Code
 
-Parameters:
-
-
-
+**Parameters**:
   * **`code`** (integer) - The Error Code to overwrite the existing one
 
 
+### _getReportArray(self)_
 
-|
-
-### getReportArray(self)
-
-|
----|---
-
-Returns: list[string]
-
+**Returns: list[string]**
     The Report Messages as List of Strings
 
-|
 
-### getErrorArray(self)
+### _getErrorArray(self)_
 
-|
----|---
-
-Returns: list[string]
-
+**Returns: list[string]**
     The Error Messages as List of Strings
 
-|
 
-### getReportString(self)
+### _getReportString(self)_
 
-|
----|---
-LogMessage.report Attribute which represents All Report Messages
+`LogMessage.report` Attribute which represents All Report Messages
 
-Returns: string
-
+**Returns: string**
     All Report Messages as single String joined each Message in a new Line
 
-|
 
-### getErrorString(self)
+### _getErrorString(self)_
 
-|
----|---
-LogMessage.error Attribute which represents All Error Messages
+`LogMessage.error` Attribute which represents All Error Messages
 
-Returns: string
-
+**Returns: string**
     All Error Messages as single String joined each Massage in a new Line
 
-|
 
-### getErrorCode(self)
+### _getErrorCode(self)_
 
-|
----|---
-LogMessage.code Attribute which represents the Highest Error Code
+`LogMessage.code` Attribute which represents the Highest Error Code
 
-Returns: integer
-
+**Returns: integer**
     The Highest recorded Error Code
 
 
-| Property Details | [hide private]
----|---
+## Property Details
 
-### report
+### _report_
 
-LogMessage.report Attribute which represents All Report Messages
+`LogMessage.report` Attribute which represents All Report Messages
 
-Get Method:
-
-    [getReportString](liblog.LogMessage-class#getReportString)(self) \- LogMessage.report Attribute which represents All Report Messages
-Set Method:
-
-    [setReport](liblog.LogMessage-class#setReport)(self, message=`'````'`) \- This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-class#report) string
-Type:
-
+**Get Method:**
+    [getReportString](liblog.LogMessage-class#getReportString)(self) - LogMessage.report Attribute which represents All Report Messages
+**Set Method:**
+    [setReport](liblog.LogMessage-class#setReport)(self, message='') - This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-class#report) string
+**Type:**
     string
----
 
-### error
 
-LogMessage.error Attribute which represents All Error Messages
+### _error_
 
-Get Method:
+`LogMessage.error` Attribute which represents All Error Messages
 
-    [getErrorString](liblog.LogMessage-class#getErrorString)(self) \- LogMessage.error Attribute which represents All Error Messages
-Set Method:
-
-    [setError](liblog.LogMessage-class#setError)(self, message=`'````'`, code=None) \- This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-class#error) string and sets and replaces the [LogMessage.code](liblog.LogMessage-class#code) Error Code
-Type:
-
+**Get Method:**
+    [getErrorString](liblog.LogMessage-class#getErrorString)(self) - LogMessage.error Attribute which represents All Error Messages
+**Set Method:**
+    [setError](liblog.LogMessage-class#setError)(self, message='', code=None) - This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-class#error) string and sets and replaces the [LogMessage.code](liblog.LogMessage-class#code) Error Code
+**Type:**
     string
----
 
-### code
 
-LogMessage.code Attribute which represents the Highest Error Code
+### _code_
 
-Get Method:
+`LogMessage.code` Attribute which represents the Highest Error Code
 
-    [getErrorCode](liblog.LogMessage-class#getErrorCode)(self) \- LogMessage.code Attribute which represents the Highest Error Code
-Set Method:
-
+**Get Method:**
+    [getErrorCode](liblog.LogMessage-class#getErrorCode)(self) - LogMessage.code Attribute which represents the Highest Error Code
+**Set Method:**
     [setErrorCode](liblog.LogMessage-class#setErrorCode)(self, code=0) \- This will overwrite the existing Error Code with the new Error Code
-Type:
-
+**Type:**
     integer
----
 
 
-   [Home](liblog-module)    |    [Trees](module-tree)    |
-[Indices](identifier-index)    |    [Help](help)    |  | LogMessage
----
-Generated by Epydoc 3.0.1 on Thu Nov 1 22:12:58 2018  |
+| [Home](liblog-module) | [Trees](module-tree) | [Indices](identifier-index) | [Help](help) |  | LogMessage |
+| :-: | :-: | :-: | :-: | --- | :-: |
+
+Generated by Epydoc 3.0.1 on Thu Nov 1 22:12:58 2018
 <http://epydoc.sourceforge.net>
----|---
 
