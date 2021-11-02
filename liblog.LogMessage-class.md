@@ -96,14 +96,12 @@ class#addErrorCode)
   * **`message`** (string) - The Message to be added to the [LogMessage.error](liblog.LogMessage-class#error) Property
   * **`code`** (integer) - The Error Code to be added
 
-**See Also:** [LogMessage.addErrorCode](liblog.LogMessage-
-class#addErrorCode)
+**See Also:** [LogMessage.addErrorCode](liblog.LogMessage-class#addErrorCode)
 
 
 ### _setReport(self, message='')_
 
-This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-
-class#report) string
+This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-class#report) string
 
 **Parameters**:
   * **`message`** (string) - The Message string thet replaces the former Report Message string
@@ -112,8 +110,7 @@ class#report) string
 ### _setError(self, message='', code=None)_
 
 This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-
-class#error) string and sets and replaces the
-[LogMessage.code](liblog.LogMessage-class#code) Error Code
+class#error) string and sets and replaces the [LogMessage.code](liblog.LogMessage-class#code) Error Code
 
 **Parameters**:
   * **`message`** (string) - The Message string that replaces former the former Error Message String
