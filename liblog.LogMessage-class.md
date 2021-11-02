@@ -63,18 +63,17 @@ It publishes the complete merged Message as Properties
 ### ___init__(self, logmessage='', errormessage='', errorcode=0)_
 _(Constructor)_
 
-A LogMessage Object can be instanciated providing initial Report Message,
-Error Message and Error Code
+A LogMessage Object can be instanciated providing initial Report Message, Error Message and Error Code
 
 **Parameters**:
   * **`logmessage`** (string) - A string Message that will be stored as [LogMessage.report](liblog.LogMessage-class#report) string Property
   * **`errormessage`** (string) - A string Message that will be stored as [LogMessage.error](liblog.LogMessage-class#error) string Property
   * **`errorcode`** (integer) - A whole Number that will be stored single [LogMessage.code](liblog.LogMessage-class#code) numeric Property
 
-**Overrides: object.__init__**
+**Overrides: object.\_\_init__**
 
 **See Also**:\
-[LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error), [LogMessage.code](liblog.LogMessage-class#code)
+    [LogMessage.report](liblog.LogMessage-class#report), [LogMessage.error](liblog.LogMessage-class#error), [LogMessage.code](liblog.LogMessage-class#code)
 
 ### _addReport(self, message)_
 Adds a Message to the Report String
@@ -87,10 +86,7 @@ Adds a Message to the Report String
 
 ### _addError(self, message, code=0)_
 
-Adds an Error Message and an Error Code. Errors are treated in an accumulative
-way that means that the Error Code is only overwritten by an higher Error Code
-as described in [LogMessage.addErrorCode](liblog.LogMessage-
-class#addErrorCode)
+Adds an Error Message and an Error Code. Errors are treated in an accumulative way that means that the Error Code is only overwritten by an higher Error Code as described in [LogMessage.addErrorCode](liblog.LogMessage-class#addErrorCode)
 
 **Parameters**:
   * **`message`** (string) - The Message to be added to the [LogMessage.error](liblog.LogMessage-class#error) Property
