@@ -1,5 +1,5 @@
-| [Home](liblog-module) | [Trees](module-tree.html) | Indices | Help | LogMessage |
-| :-: | :-: | :-: | :-: | :-: |
+| [Home](liblog-module) | [Trees](module-tree.html) | Indices | Help | | LogMessage |
+| :-: | :-: | :-: | :-: | ---| --: |
 
 Module liblog
 
@@ -25,5 +25,5 @@ This is a Class to manage accumulative Log and Error strings and the numeric Err
 
 `__package__ = None`
 
-| [Home](liblog-module) | [Trees](module-tree.html) | Indices | Help | LogMessage |
-| :-: | :-: | :-: | :-: | :-: |
+| [Home](liblog-module) | [Trees](module-tree.html) | Indices | Help | | LogMessage |
+| :-: | :-: | :-: | :-: | ---| --: |
