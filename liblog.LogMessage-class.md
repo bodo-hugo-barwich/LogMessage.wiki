@@ -3,6 +3,7 @@
 
 [Module liblog](liblog-module) :: Class LogMessage
 
+
 # Class LogMessage
 
     object --+
@@ -11,20 +12,15 @@
 
 * * *
 
-This is a Class to manage accumulative Log and Error strings and the numeric
-Error Code and return them as single String
-
-It offers Methods to progressively add Messages to the Log or Error Registry
-
-The Error Code is accumulative since it keeps only the Highest Value.
-
+This is a Class to manage accumulative Log and Error strings and the numeric Error Code and return them as single String \
+It offers Methods to progressively add Messages to the Log or Error Registry \
+The Error Code is accumulative since it keeps only the Highest Value. \
 It publishes the complete merged Message as Properties
 
 * * *
 
-See Also:
-
-[`LogMessage.report`](liblog.LogMessage-class#report), [`LogMessage.error`](liblog.LogMessage-class#error), [`LogMessage.code`](liblog.LogMessage-class#code)
+**See Also:**
+    [`LogMessage.report`](liblog.LogMessage-class#report), [`LogMessage.error`](liblog.LogMessage-class#error), [`LogMessage.code`](liblog.LogMessage-class#code)
 
 
 ## Instance Methods
