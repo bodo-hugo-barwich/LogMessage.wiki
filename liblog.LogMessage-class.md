@@ -131,7 +131,7 @@ This will overwrite the existing Error Code with the new Error Code
 
 ### _getReportArray(self)_
 
-**Returns: list[string]**
+**Returns: list[string]** \
     The Report Messages as List of Strings
 
 
@@ -172,9 +172,9 @@ This will overwrite the existing Error Code with the new Error Code
 `LogMessage.report` Attribute which represents All Report Messages
 
 **Get Method:** \
-    [getReportString](liblog.LogMessage-class#getReportString)(self) - LogMessage.report Attribute which represents All Report Messages
+    [`getReportString`](liblog.LogMessage-class#getReportString)`(self)` - LogMessage.report Attribute which represents All Report Messages
 **Set Method:** \
-    [setReport](liblog.LogMessage-class#setReport)(self, message='') - This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-class#report) string
+    [`setReport`](liblog.LogMessage-class#setReport)`(self, message='')` - This Method sets by Replacement the [LogMessage.report](liblog.LogMessage-class#report) string
 **Type:** \
     string
 
@@ -184,9 +184,9 @@ This will overwrite the existing Error Code with the new Error Code
 `LogMessage.error` Attribute which represents All Error Messages
 
 **Get Method:** \
-    [getErrorString](liblog.LogMessage-class#getErrorString)(self) - LogMessage.error Attribute which represents All Error Messages
+    [`getErrorString`](liblog.LogMessage-class#getErrorString)`(self)` - LogMessage.error Attribute which represents All Error Messages
 **Set Method:** \
-    [setError](liblog.LogMessage-class#setError)(self, message='', code=None) - This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-class#error) string and sets and replaces the [LogMessage.code](liblog.LogMessage-class#code) Error Code
+    [`setError`](liblog.LogMessage-class#setError)`(self, message='', code=None)` - This Method sets by Replacement the [LogMessage.error](liblog.LogMessage-class#error) string and sets and replaces the [LogMessage.code](liblog.LogMessage-class#code) Error Code
 **Type:** \
     string
 
@@ -196,9 +196,9 @@ This will overwrite the existing Error Code with the new Error Code
 `LogMessage.code` Attribute which represents the Highest Error Code
 
 **Get Method:** \
-    [getErrorCode](liblog.LogMessage-class#getErrorCode)(self) - LogMessage.code Attribute which represents the Highest Error Code
+    [`getErrorCode`](liblog.LogMessage-class#getErrorCode)`(self)` - LogMessage.code Attribute which represents the Highest Error Code
 **Set Method:** \
-    [setErrorCode](liblog.LogMessage-class#setErrorCode)(self, code=0) \- This will overwrite the existing Error Code with the new Error Code
+    [`setErrorCode`](liblog.LogMessage-class#setErrorCode)`(self, code=0)` - This will overwrite the existing Error Code with the new Error Code
 **Type:** \
     integer
 
